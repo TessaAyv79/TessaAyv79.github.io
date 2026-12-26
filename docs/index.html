@@ -1,200 +1,106 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Machine Learning Portfolio</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
-        
-        body {
-            font-family: 'Roboto', sans-serif;
-        }
-        
-        .video-container {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 20px 0;
-        }
-        .video-container video {
-            width: 150%;
-            max-width: 800px;
-            height: auto;
-        }
-
-        .ppt-link {
-            display: block;
-            margin: 20px 0;
-            text-align: center;
-        }
-
-        .ppt-link a {
-            font-size: 18px;
-            color: #007BFF;
-            text-decoration: none;
-        }
-
-        .ppt-link a:hover {
-            text-decoration: underline;
-        }
-        
-        .resume-section table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-        .resume-section th, .resume-section td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            text-align: left;
-        }
-        .resume-section th {
-            background-color: #f4f4f4;
-            font-weight: bold;
-        }
-        .resume-section tr:nth-child(even) {
-            background-color: #f9f9f9;
-        }
-        .resume-section tr:hover {
-            background-color: #f1f1f1;
-        }
-        .resume-section h3 {
-            margin-top: 0;
-            font-weight: 700;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tessa Nejla Ayvazoglu | Secure AI systems</title>
+<meta name="description" content="Portfolio of Tessa Nejla Ayvazoglu, founder of VirtexAI. 17+ years in enterprise banking software, now building secure and governed AI systems.">
+<meta property="og:title" content="Tessa Nejla Ayvazoglu | Secure AI systems">
+<meta property="og:description" content="From mainframe banking to secure, governed AI systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c1512;--panel:#111e19;--line:#23372f;--text:#eef5f0;--mut:#a5bab0;--grn:#5fe39a;--amb:#ffb84d;--red:#ff7a6b;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 1.0625rem/1.6 'IBM Plex Sans',system-ui,sans-serif}
+a{color:var(--grn);text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:3px solid var(--amb);outline-offset:3px;border-radius:4px}
+.w{max-width:1160px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:28px;align-items:center;min-height:64px}nav a{color:var(--text);text-decoration:none;white-space:nowrap}nav a:hover{color:var(--grn)}nav .n{font-weight:600;margin-right:auto}
+h1{font-size:clamp(2.6rem,6.4vw,5rem);line-height:1.02;letter-spacing:-.035em;font-weight:700;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.12;letter-spacing:-.022em;margin:0 0 12px;text-wrap:balance}h3{font-size:1.3rem;line-height:1.25;margin:0;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}.mut{color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(48px,8vw,104px)}
+.hero p{font-size:1.2rem;margin:24px 0 32px}.act{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;border:1.5px solid var(--grn);background:var(--grn);color:#06130c;font-family:inherit;font-size:1rem;line-height:1.3;font-weight:600;text-decoration:none;cursor:pointer}.btn.o{background:none;color:var(--text);border-color:#4a6a5c}.btn:hover{background:#86efb5;border-color:#86efb5}.btn.o:hover{background:none;border-color:var(--grn);color:var(--grn)}
+.scr{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}.scr pre{margin:0;padding:24px 24px 0;font:400 .95rem/1.75 'IBM Plex Mono',monospace;color:var(--grn);min-height:12.4em;white-space:pre-wrap}.scr canvas{display:block;width:100%;height:210px}
+section{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
+.gate{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-top:32px}.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.case dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:18px 0 22px}.case dt{color:var(--mut)}.case dd{margin:0}
+.lvl{font-weight:600}.hi{color:var(--amb)}.lo{color:var(--grn)}
+.log{list-style:none;margin:14px 0 0;padding:0;font:400 .9rem/1.5 'IBM Plex Mono',monospace;min-height:14em}.log li{padding:8px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.log li:first-child{border:0}
+.grp{margin-top:44px}.grp>h3{color:var(--mut);font-weight:500;margin-bottom:16px}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.g.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.c{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}.c:hover{border-color:var(--grn);transform:translateY(-3px)}.c img{width:100%;aspect-ratio:580/128;display:block;border-bottom:1px solid var(--line)}
+.c div{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}.c p{color:var(--mut)}.c small{margin-top:auto;padding-top:8px;color:var(--grn);font-size:.92rem}
+.plain{list-style:none;padding:0;margin:0}.plain li{border-top:1px solid var(--line)}.plain a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:4px 24px;padding:16px 0;color:var(--text);text-decoration:none}.plain a:hover b{color:var(--grn)}.plain span{color:var(--mut)}
+.vid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}.vid iframe{width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px}
+.exp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:36px 0 0;padding:0;list-style:none}.exp li{border-top:3px solid var(--grn);padding-top:18px}.exp li:last-child{border-color:var(--amb)}.exp p{color:var(--mut);margin-top:8px}
+footer{border-top:1px solid var(--line);padding-block:56px}footer .act{margin-top:24px}
+@media(max-width:820px){.hero,.gate,.vid,.exp{grid-template-columns:minmax(0,1fr)}.plain a{grid-template-columns:minmax(0,1fr)}nav .w{gap:18px}nav .h{display:none}.log{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.c{transition:none}}
+</style>
 </head>
-<body class="is-preload">
+<body>
+<nav aria-label="Main"><div class="w"><a class="n" href="#top">Tessa Nejla Ayvazoglu</a><a href="#work">Work</a><a class="h" href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<main id="top">
+<div class="w hero">
+<div><h1>AI systems a bank could trust</h1>
+<p class="mut">I spent 17+ years building enterprise banking software. Today I run VirtexAI and build AI that is audited, access-controlled and answerable to people.</p>
+<div class="act"><a class="btn" href="#work">See the work</a><a class="btn o" href="https://www.linkedin.com/in/tessa-nejla-ayvazoglu/">LinkedIn</a></div></div>
+<div class="scr" role="img" aria-label="Animation: COBOL code types itself on a mainframe screen and calls a network of AI agents"><pre id="t" aria-hidden="true"></pre><canvas id="n" aria-hidden="true"></canvas></div>
+</div>
 
-    <!-- Wrapper -->
-    <div id="wrapper" class="fade-in">
+<section id="gate"><div class="w"><h2>Try the approval gate</h2>
+<p class="mut">AEGIS-SOC lets agents handle low-risk actions and sends the rest to a person. In this simplified demo, that person is you.</p>
+<div class="gate"><div class="box case" aria-live="polite"><h3 id="ct"></h3><dl><dt>Agent proposes</dt><dd id="ca"></dd><dt>Confidence</dt><dd id="cc"></dd><dt>Decision</dt><dd id="cl" class="lvl"></dd></dl><div class="act" id="cb"></div></div>
+<div class="box"><h3>Audit log</h3><ol class="log" id="lg"></ol></div></div></div></section>
 
-        <!-- Intro -->
-        <div id="intro">
-            <h1>My Machine Learning Portfolio</h1>
-            <p>Explore the various projects below:</p>
-            <ul class="actions">
-                <li><a href="#projects" class="button icon solid solo fa-arrow-down scrolly">Explore</a></li>
-            </ul>
-        </div>
+<section id="work"><div class="w"><h2>Work</h2><p class="mut">Each project opens on GitHub with its code, tests and known limits.</p>
+<div class="grp"><h3>AI security</h3><div class="g two">
+<a class="c" href="https://github.com/TessaAyv79/aegis-soc"><img src="assets/art/aegis-soc.svg" alt=""><div><h3>AEGIS-SOC</h3><p>AI agents investigate every bank alert. People approve anything with high impact.</p><small>Python, 17 tests, 12 red-team scenarios</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/aegis-x"><img src="assets/art/aegis-x.svg" alt=""><div><h3>AEGIS-X</h3><p>A policy gateway that checks every tool call an AI coding agent makes.</p><small>Python, Streamlit, 43 tests</small></div></a></div>
+<div class="g" style="margin-top:20px">
+<a class="c" href="https://github.com/TessaAyv79/argus-cti"><img src="assets/art/argus-cti.svg" alt=""><div><h3>ARGUS-CTI</h3><p>A language model proposes threat intelligence. Fixed rules check each claim.</p><small>Python, Qwen2.5, MITRE ATT&amp;CK</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/aegis-kg"><img src="assets/art/aegis-kg.svg" alt=""><div><h3>AEGIS-KG</h3><p>A knowledge graph linking alerts, actors, weaknesses and business risk.</p><small>Python, STIX 2.1, Neo4j export</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/aegis-fed"><img src="assets/art/aegis-fed.svg" alt=""><div><h3>AEGIS-FED</h3><p>Five simulated banks train one ransomware detector without sharing raw data.</p><small>Python, federated learning</small></div></a></div></div>
+<div class="grp"><h3>Products, cloud and machine learning</h3><div class="g two">
+<a class="c" href="https://github.com/TessaAyv79/newstart-canada"><img src="assets/art/newstart.svg" alt=""><div><h3>NewStart Canada</h3><p>Settlement resources, jobs, mentors and an AI career assistant for newcomers.</p><small>FastAPI, React, PostgreSQL</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/azure-bicep-web-platform"><img src="assets/art/azure-bicep.svg" alt=""><div><h3>Azure Web Platform</h3><p>Infrastructure as code that scales from two to five instances.</p><small>Bicep, Azure SQL, Application Gateway</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/safeplayai-capstone-ml"><img src="assets/art/safeplayai.svg" alt=""><div><h3>SafePlayAI</h3><p>Finds scam messages in game chats. The best model reached 96% accuracy on 400 test messages.</p><small>Python, scikit-learn</small></div></a>
+<a class="c" href="https://github.com/TessaAyv79/stockseeker"><img src="assets/art/stockseeker.svg" alt=""><div><h3>StockSeeker</h3><p>A stock dashboard that charts indicators and compares forecasting models.</p><small>Streamlit, Keras, scikit-learn</small></div></a></div></div>
+<div class="grp"><h3>Data analysis</h3><ul class="plain">
+<li><a href="Credit_Score_v32.html"><b>Credit score classification</b><span>Notebook</span></a></li>
+<li><a href="Credit_Card_Fraud_Detection.html"><b>Credit card fraud detection</b><span>Notebook</span></a></li>
+<li><a href="TikTokAnalaysis_V1.html"><b>TikTok claims analysis</b><span>Notebook</span></a></li>
+<li><a href="https://github.com/TessaAyv79/california-housing-analysis"><b>California housing prices</b><span>Regression with XGBoost and SHAP</span></a></li>
+<li><a href="https://github.com/TessaAyv79/rl-stock-trading"><b>Reinforcement learning for trading</b><span>Q-Learning, SARSA, DQN and Double DQN</span></a></li>
+<li><a href="https://github.com/TessaAyv79/salmon-weight-estimation"><b>Salmon weight estimation</b><span>Images and measurements</span></a></li></ul></div></div></section>
 
-        <!-- Header -->
-        <header id="header">
-            <a href="index.html" class="logo">Machine Learning Portfolio</a>
-        </header>
+<section><div class="w vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bPIJCWfmiaY" title="StockSeeker video walkthrough" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><div><h2>StockSeeker on video</h2><p class="mut">A walkthrough of the dashboard, from price charts to model forecasts.</p></div></div></section>
 
-        <!-- Nav -->
-        <nav id="nav">
-            <ul class="links">
-                <li class="active"><a href="index.html">Home</a></li>
-                <li><a href="personal1.html">Generic Page</a></li>
-            </ul>
-            <ul class="icons">
-                <li><a href="https://www.linkedin.com/in/tessa-nejla-ayvazoglu/" class="icon brands fa-linkedin" target="_blank" rel="noopener noreferrer"><span class="label">LinkedIn</span></a></li>
-                <li><a href="https://x.com/Kristal48712726" class="icon brands fa-twitter" target="_blank" rel="noopener noreferrer"><span class="label">X (Twitter)</span></a></li>
-                <li><a href="https://www.instagram.com/tessa_ayv/" class="icon brands fa-instagram" target="_blank" rel="noopener noreferrer"><span class="label">Instagram</span></a></li>
-                <li><a href="https://www.facebook.com/tessa.ayv" class="icon brands fa-facebook-f" target="_blank" rel="noopener noreferrer"><span class="label">Facebook</span></a></li>
-                <li><a href="https://github.com/TessaAyv79" class="icon brands fa-github" target="_blank" rel="noopener noreferrer"><span class="label">GitHub</span></a></li>
-                <li><a href="https://www.youtube.com/@tessanejlaayv.4561" class="icon brands fa-youtube" target="_blank" rel="noopener noreferrer"><span class="label">YouTube</span></a></li>
-            </ul>
-        </nav>
-
-        <!-- Main -->
-        <div id="main">
-
-           
-            <!-- Featured Post -->
-            <article class="post featured">
-                <header class="major">
-                    <span class="date">Recent Projects</span>
-                    <h2><a href="#">My Latest<br />Work</a></h2>
-                    <p>This is a repository of the projects I have worked on or am currently working on. It is updated regularly. I also have the Jupyter Notebook version of some of my Kaggle kernels here.</p>
-                    <p>My Kaggle profile: <a href="https://www.kaggle.com/tessanejlaayv" target="_blank" rel="noopener noreferrer">Kaggle Profile</a></p>
-                    <p>Currently, I am working on the Stock Seeker app, enhancing it with reinforcement learning, and designing a fun version for children. I have a number of projects both big and small that I am actively working on or have planned for the future.</p>
-                </header>
-                <!-- Video Section -->
-                <div class="video-container">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/bPIJCWfmiaY?mute=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-                </div>
-                <div class="ppt-link">
-                    <p>View the <a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/Project_MLP_Presentation_V1.pdf" download>Stock Seeker Presentation</a></p>
-                </div>
-            </article>
-
-            <!-- Projects -->
-            <section id="projects" class="posts">
-                <article>
-                    <header>
-                        <h2><a href="https://drive.google.com/file/d/1IDXId88-c8o6vFlQx2kpAQt70r1igApu/view?usp=drive_link">Amazon Stock Ticker Analysis</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://drive.google.com/file/d/1ngKvcTJtd-BKEHhv6txJjFPSLiK6OPwy/view?usp=drive_link">LobLaw Customer Analysis</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://drive.google.com/file/d/1ba0jZIUFGTyQeQJMV2dmppP2UFKmOTdw/view?usp=drive_link">GoodLife Fitness Opt.</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://drive.google.com/file/d/1enDpUSClOri1q70PJToFGAC33mzDEc63/view?usp=drive_link">GoodLife Gym Opt.</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/Credit_Card_Fraud_Detection.html">Credit Card Fraud Detection</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/TikTokAnalaysis_V1.html">TikTok Analysis V1</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://drive.google.com/file/d/1itNfqwK8_RTRn-SE7SiWfNzcJS8s_n60/view?usp=drive_link">Stock Seeker</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/Credit_Score_v32.html">Credit Score</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/Lab8_Tessa_Mnist_DenseNeuralNetworks_Tensorflow.html">MNIST Classification with Dense Neural Networks</a></h2>
-                    </header>
-                </article>
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/TessaAyv79/TessaAyv79.github.io/blob/main/docs/Lab9_Tessa_Mnist_DenseNeuralNetworks_TensorflowKeras.html">MNIST Classification with Dense Neural Networks (using Tensorflow) & Avoiding Overfitting by Saving a Model</a></h2>
-                    </header>
-                </article>
-            </section>
-
-        </div>
-
-        <!-- Footer -->
-        <footer id="footer">
-            <ul class="icons">
-                <li><a href="https://github.com/TessaAyv79" class="icon brands fa-github" target="_blank" rel="noopener noreferrer"><span class="label">GitHub</span></a></li>
-            </ul>
-        </footer>
-
-    </div>
-
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
-
-</body>
-</html>
+<section id="experience"><div class="w"><h2>Experience</h2><ol class="exp">
+<li><h3>Akbank, Istanbul</h3><p>13+ years on loan, credit card and fraud monitoring systems, in COBOL, CICS, DB2 and Java.</p></li>
+<li><h3>TD Bank, Toronto</h3><p>Analysis and development for personal banking systems on the mainframe.</p></li>
+<li><h3>VirtexAI, Waterloo</h3><p>Founder. AI products, custom agents and cloud solutions.</p></li></ol></div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Get in touch</h2><p class="mut">The quickest way to reach me is a message on LinkedIn.</p><div class="act"><a class="btn" href="https://www.linkedin.com/in/tessa-nejla-ayvazoglu/">Message me on LinkedIn</a><a class="btn o" href="https://github.com/TessaAyv79">GitHub</a><a class="btn o" href="https://www.kaggle.com/tessanejlaayv">Kaggle</a><a class="btn o" href="https://www.youtube.com/@tessanejlaayv.4561">YouTube</a></div></div></footer>
+<script>
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,$=i=>document.getElementById(i);
+const code='IDENTIFICATION DIVISION.\nPROGRAM-ID. AYVAZOGLU.\nPROCEDURE DIVISION.\n    PERFORM 17-YEARS-BANKING.\n    CALL "AI-SYSTEMS".\n    DISPLAY "HUMAN APPROVED".';
+let k=still?code.length:0;(function ty(){$('t').textContent=code.slice(0,k)+(k<code.length?'_':'');if(k++<code.length)setTimeout(ty,code[k-1]==='\n'?260:38)})();
+const cv=$('n'),x=cv.getContext('2d');let W,H,D;function size(){D=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0)}
+const N=[[.08,.5],[.28,.22],[.28,.78],[.5,.5],[.72,.2],[.72,.8],[.92,.5]],E=[[0,1],[0,2],[1,3],[2,3],[1,2],[3,4],[3,5],[4,6],[5,6]];let m=[-999,-999];
+cv.onpointermove=e=>m=[e.offsetX,e.offsetY];cv.onpointerleave=()=>m=[-999,-999];
+function dr(t){x.clearRect(0,0,W,H);const p=N.map(([a,b],i)=>{let X=a*W+(still?0:Math.sin(t/1400+i)*6),Y=b*H+(still?0:Math.cos(t/1700+i*2)*7),d=Math.hypot(m[0]-X,m[1]-Y);if(d<90){X+=(X-m[0])/d*(90-d)*.3;Y+=(Y-m[1])/d*(90-d)*.3}return[X,Y]});
+x.lineWidth=2;E.forEach(([a,b],i)=>{x.strokeStyle='#2f4b40';x.beginPath();x.moveTo(...p[a]);x.lineTo(...p[b]);x.stroke();const f=(t/2200+i*.37)%1;x.fillStyle='#ffb84d';x.beginPath();x.arc(p[a][0]+(p[b][0]-p[a][0])*f,p[a][1]+(p[b][1]-p[a][1])*f,3.5,0,7);x.fill()});
+p.forEach(([X,Y],i)=>{x.fillStyle='#0c1512';x.strokeStyle=i==3||i==6?'#ffb84d':'#5fe39a';x.lineWidth=3;x.beginPath();x.arc(X,Y,i==3?13:9,0,7);x.fill();x.stroke()});if(!still)requestAnimationFrame(dr)}
+addEventListener('resize',()=>{size();if(still)dr(0)});size();still?dr(0):requestAnimationFrame(dr);
+const S=[['Phishing email reported by an employee','Quarantine the email',97,0],['Unusual login to a payment server','Isolate the payment server',88,1],['Known malicious domain contacted','Block the domain',95,0],['Large transfer of customer records','Disable the user account',81,1],['Outdated library on a test machine','Open a patch request',93,0],['Ransomware pattern on a file share','Shut down the file share',84,1]];
+let c=0,q=[],tm;const lg=t=>{q.unshift(t);q=q.slice(0,5);$('lg').replaceChildren(...q.map(v=>Object.assign(document.createElement('li'),{textContent:v})))};
+function b(t,o,f){const e=document.createElement('button');e.className='btn'+(o?' o':'');e.textContent=t;e.onclick=f;return e}
+function show(){const s=S[c%S.length];$('ct').textContent=s[0];$('ca').textContent=s[1];$('cc').textContent=s[2]+'%';$('cl').textContent=s[3]?'High impact. Waiting for you.':'Low risk. The agent can act.';$('cl').className='lvl '+(s[3]?'hi':'lo');
+const nx=t=>{lg(t);c++;show()};$('cb').replaceChildren(...(s[3]?[b('Approve',0,()=>nx('Approved by you: '+s[1])),b('Reject',1,()=>nx('Rejected by you: '+s[1]))]:[b('Let the agent act',0,()=>nx('Executed by agent: '+s[1]))]))}
+lg('Demo started');show();
+</script>
+</body></html>
