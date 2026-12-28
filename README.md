@@ -1,13 +1,16 @@
-# Machine Learning Portfolio
+# Portfolio Site
 
-Source for my portfolio site: **https://tessaayv79.github.io**
+Source for **https://tessaayv79.github.io**
 
-The site collects my data science and machine learning projects, including StockSeeker, credit
-card fraud detection, credit scoring, TikTok claims analysis, gym attendance analysis and MNIST
-classification.
+A single-page portfolio of AI security, cloud and data projects, with an interactive approval demo,
+one-page project briefs and readable notebook reports. Built with plain HTML, CSS and JavaScript.
 
-The site is served from the `docs/` folder. Template: *Massively* by [HTML5 UP](https://html5up.net),
-used under its license (see `docs/LICENSE.txt`).
+| Folder | Content |
+|---|---|
+| `docs/index.html` | The site |
+| `docs/briefs/` | One-page PDF brief for each project |
+| `docs/assets/art/` | Animated project graphics and result charts |
+| `docs/*.html` | Notebook reports |
 
 ## Author
 
